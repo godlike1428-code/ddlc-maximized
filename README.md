@@ -2,7 +2,7 @@
 
 A Doki Doki Literature Club fan mod. This page only hosts the finished mod files and updates.
 
-**Download:** grab `DDLC Maximized Installer.zip` from the [latest release](../../releases/latest).
+**Download:** grab `DDLC-Maximized-Installer.zip` from the [latest release](../../releases/latest).
 
 ```
 HOW TO INSTALL
